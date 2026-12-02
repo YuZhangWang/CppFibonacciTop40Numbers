@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/09FibonacciTop40Numbers` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppFibonacciTop40Numbers`](https://github.com/YuZhangWang/CppFibonacciTop40Numbers) |
-| 配套博客 | [Fibonacci Top40 Numbers](https://yuzhang.wang/project-cpp-fibonacci-top40-numbers/) |
+| 配套博客 | [Fibonacci Top40 Numbers](https://yuzhang.wang/195-cpp-fibonacci-top40-numbers/) |
 
 ## 目录结构
 
@@ -128,7 +128,7 @@ int main()
 
 ## 相关文章
 
-- 博客文章：[Fibonacci Top40 Numbers](https://yuzhang.wang/project-cpp-fibonacci-top40-numbers/)
+- 博客文章：[Fibonacci Top40 Numbers](https://yuzhang.wang/195-cpp-fibonacci-top40-numbers/)
 - GitHub 仓库：[CppFibonacciTop40Numbers](https://github.com/YuZhangWang/CppFibonacciTop40Numbers)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
